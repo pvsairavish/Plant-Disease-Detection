@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "bundle_version": "model_bundle_v1",
+  "model_name": "efficientnet_b0",
+  "num_classes": 15,
+  "image_size": 224,
+  "preprocess": {
+    "model_name": "efficientnet_b0",
+    "image_size": 224,
+    "resize_size": 256,
+    "center_crop": true,
+    "interpolation": "bilinear",
+    "normalize_mode": "imagenet",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "temperature": 0.47896,
+  "abstention": {
+    "policy_approved": true,
+    "min_confidence": 0.1,
+    "target_max_risk": 0.05,
+    "min_coverage": 0.5,
+    "note": "Fail closed if policy_approved is False or min_confidence is None; confidence is not a robust OOD guarantee."
+  },
+  "training_provenance": {
+    "declared_scope": "15-class PlantVillage dataset (3 crops)",
+    "seed": 42,
+    "pretrained": true,
+    "cuda_available": true,
+    "gpu_name": "Tesla T4",
+    "split_manifest_sha256": "20852fb4db7ff81561231f9d45e9c5ae6a51af908db0ea5c05f36f13891fad58",
+    "test_manifest_sha256": "97b67ce24cd7e4d2561909105f26e8862b2e0d06f84eb70cf29895b2a182cc13",
+    "nested_mirror_audit": {
+      "exists": false,
+      "is_exact_mirror_confirmed": false
+    },
+    "is_final_gpu_model": true
+  }
+}

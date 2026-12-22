@@ -1,0 +1,30 @@
+{
+  "bundle_version": "model_bundle_v1",
+  "created_utc": "2026-12-21T14:44:22.236965+00:00",
+  "model_status": "final_gpu",
+  "dataset_split_sha256": "20852fb4db7ff81561231f9d45e9c5ae6a51af908db0ea5c05f36f13891fad58",
+  "test_manifest_sha256": "97b67ce24cd7e4d2561909105f26e8862b2e0d06f84eb70cf29895b2a182cc13",
+  "framework": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "numpy": "2.1.3"
+  },
+  "file_sha256": {
+    "class_names.json": "75e9ab85f377dbee0719281946d0b8e6fee163b534512229742c93cd669a657a",
+    "examples/parity_reference.json": "d6c4184c07b623f8628b1668ae4c7cf4925ca05a9e725447a3d7bd0d9919d1c9",
+    "examples/sample_00_006adb74-934f-448f-a14f-62181742127b___JR_B.Spot 3395.JPG": "84a7cceea14c879fcfea25b52b90bfc0e8a13f1fbceb0fb3ccd21045cb54a102",
+    "examples/sample_01_03396fd1-be05-40a7-81b2-67000e77d479___JR_HL 8721.JPG": "3272b725fbd5ce2cd2bfdb08e6c2ea680fa40853e5b10fc5c348c4eeac7595d0",
+    "examples/sample_02_001187a0-57ab-4329-baff-e7246a9edeb0___RS_Early.B 8178.JPG": "100079e00ccf046c761599235a1a73db03980fa4847b2a2fe8ea4092bca6bf5c",
+    "examples/sample_03_0051e5e8-d1c4-4a84-bf3a-a426cdad6285___RS_LB 4640.JPG": "96baa8bba4a2397887e94753a8908e35108a88a1c4715c7eab259a3bfae00b27",
+    "examples/sample_04_00fc2ee5-729f-4757-8aeb-65c3355874f2___RS_HL 1864.JPG": "1c057430715c288100b64ac6136b69f23f8708f92e7e4f0410ac16b110325946",
+    "examples/sample_05_014b58ae-091b-408a-ab4a-5a780cd1c3f3___GCREC_Bact.Sp 2971.JPG": "15c3944c3b4e6516d9ab710240b11131c2cf1b5b56c175e8e3455ecfdb4f5d36",
+    "metrics_summary.json": "795fa9157fbbc8f921e52dbded29f3f722e90bc8286eab28e03f599c7dc2f102",
+    "model.pt": "f1e37a118347ca48b87f76ae59a2f64e1b793156454f235acf5a0c170c337231",
+    "model_config.json": "48419d76da0170ef8d402ea4395ff8a43face112129873f16a4815a5ec3f8dbb",
+    "recommendations.json": "1b52e9ab38b83ff3808da005a4ed02877da71c28cdab8ab9b91e82accf4392d6",
+    "confusion_matrix.png": "17021d84f9fa448ed6a274fb0bca208fea4e2240eececc67264b17e05cce5d4c"
+  },
+  "added_post_export": {
+    "confusion_matrix.png": "Extracted verbatim from plant-disease-detection.ipynb cell 87 output (original backup in ../model_bundle_v1 unchanged)"
+  }
+}

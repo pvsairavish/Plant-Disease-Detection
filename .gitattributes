@@ -1,0 +1,8 @@
+# Preserve exact byte-for-byte contents of frozen SHA-256-verified model bundles
+model_bundle_v1/** -text
+streamlit_app/artifacts/** -text
+*.pt binary
+*.png binary
+*.JPG binary
+*.jpg binary
+*.ipynb -text

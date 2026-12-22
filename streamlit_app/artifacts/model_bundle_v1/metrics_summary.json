@@ -1,0 +1,29 @@
+{
+  "selected_model": "efficientnet_b0",
+  "declared_scope": "15-class PlantVillage dataset (3 crops)",
+  "is_final_gpu_model": true,
+  "test_samples": 3093,
+  "top1_accuracy": 0.9958,
+  "top3_accuracy": 0.999,
+  "balanced_accuracy": 0.996,
+  "macro_precision": 0.9961,
+  "macro_recall": 0.996,
+  "macro_f1": 0.996,
+  "weighted_f1": 0.9958,
+  "goal_90pct_met": true,
+  "test_nll_cal": 0.0164,
+  "test_brier_cal": 0.0062,
+  "test_ece_cal": 0.0034,
+  "temperature": 0.47896,
+  "policy_approved": true,
+  "abstention_threshold": 0.1,
+  "test_coverage": 1.0,
+  "test_selective_acc": 0.9958,
+  "cpu_p50_ms": 28.67,
+  "cpu_p95_ms": 30.8,
+  "limitations": [
+    "Trained on controlled studio-background PlantVillage images; real-world field performance is unmeasured.",
+    "Confidence score is NOT proof of class membership or OOD rejection.",
+    "Dark/black-background images cluster inside Tomato_Late_blight (audit Grad-CAM below)."
+  ]
+}

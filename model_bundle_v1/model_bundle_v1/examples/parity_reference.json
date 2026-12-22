@@ -1,0 +1,140 @@
+[
+  {
+    "filename": "sample_00_006adb74-934f-448f-a14f-62181742127b___JR_B.Spot 3395.JPG",
+    "true_class": "Pepper__bell___Bacterial_spot",
+    "expected_pred_class": "Pepper__bell___Bacterial_spot",
+    "expected_pred_prob": 0.999579,
+    "expected_logits": [
+      5.23382,
+      -0.62081,
+      -0.85351,
+      -0.58396,
+      1.10729,
+      -1.10908,
+      -0.81212,
+      -1.33034,
+      -1.69947,
+      0.8527,
+      -2.06439,
+      0.36744,
+      -5.50152,
+      0.66487,
+      -1.01188
+    ]
+  },
+  {
+    "filename": "sample_01_03396fd1-be05-40a7-81b2-67000e77d479___JR_HL 8721.JPG",
+    "true_class": "Pepper__bell___healthy",
+    "expected_pred_class": "Pepper__bell___healthy",
+    "expected_pred_prob": 0.998471,
+    "expected_logits": [
+      -0.20868,
+      5.03903,
+      0.46086,
+      0.21129,
+      1.74614,
+      -1.58167,
+      0.15634,
+      -0.82345,
+      -0.3882,
+      -0.67915,
+      -1.22554,
+      -0.99987,
+      -2.90109,
+      0.88033,
+      0.75811
+    ]
+  },
+  {
+    "filename": "sample_02_001187a0-57ab-4329-baff-e7246a9edeb0___RS_Early.B 8178.JPG",
+    "true_class": "Potato___Early_blight",
+    "expected_pred_class": "Potato___Early_blight",
+    "expected_pred_prob": 0.999685,
+    "expected_logits": [
+      -0.27294,
+      -0.15953,
+      5.87629,
+      -0.51201,
+      1.88302,
+      -0.23161,
+      -0.11481,
+      -0.44444,
+      0.08447,
+      -1.23719,
+      -0.84477,
+      0.26399,
+      -0.61261,
+      1.05531,
+      -1.22035
+    ]
+  },
+  {
+    "filename": "sample_03_0051e5e8-d1c4-4a84-bf3a-a426cdad6285___RS_LB 4640.JPG",
+    "true_class": "Potato___Late_blight",
+    "expected_pred_class": "Potato___Late_blight",
+    "expected_pred_prob": 0.998052,
+    "expected_logits": [
+      -0.77326,
+      -0.88954,
+      -0.38738,
+      5.46236,
+      1.6887,
+      -0.91714,
+      0.09755,
+      2.34408,
+      -0.38576,
+      -1.74726,
+      -0.29221,
+      -1.35446,
+      -1.39869,
+      0.67018,
+      -0.58662
+    ]
+  },
+  {
+    "filename": "sample_04_00fc2ee5-729f-4757-8aeb-65c3355874f2___RS_HL 1864.JPG",
+    "true_class": "Potato___healthy",
+    "expected_pred_class": "Potato___healthy",
+    "expected_pred_prob": 0.999995,
+    "expected_logits": [
+      -1.92432,
+      -1.37699,
+      -1.43223,
+      -3.57071,
+      5.67748,
+      -2.52582,
+      -1.04425,
+      -2.03011,
+      -1.81601,
+      -2.8093,
+      -3.84331,
+      -3.04017,
+      -1.84831,
+      -0.43998,
+      -2.22211
+    ]
+  },
+  {
+    "filename": "sample_05_014b58ae-091b-408a-ab4a-5a780cd1c3f3___GCREC_Bact.Sp 2971.JPG",
+    "true_class": "Tomato_Bacterial_spot",
+    "expected_pred_class": "Tomato_Bacterial_spot",
+    "expected_pred_prob": 0.996543,
+    "expected_logits": [
+      -0.40421,
+      0.21828,
+      -0.28604,
+      -0.13745,
+      2.11817,
+      4.89521,
+      0.39659,
+      -1.05871,
+      -0.48399,
+      -1.12432,
+      -1.98411,
+      -0.56141,
+      -0.61513,
+      0.77479,
+      -0.91069
+    ]
+  }
+]

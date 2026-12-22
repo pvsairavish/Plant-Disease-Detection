@@ -1,0 +1,19 @@
+# Local virtual environments & Python caches (never commit)
+.venv/
+venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Environment & secrets
+.env
+.env.*
+**/.streamlit/secrets.toml
+
+# Temporary / user uploads / logs
+uploads/
+tmp/
+*.log
+.DS_Store
+Thumbs.db

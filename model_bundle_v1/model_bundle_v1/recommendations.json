@@ -1,0 +1,249 @@
+{
+  "kb_version": "draft-1.0.0",
+  "policy_note": "Educational draft entries pending qualified agronomist review; zero chemical brands/dosages.",
+  "entries": {
+    "Pepper__bell___Bacterial_spot": {
+      "crop": "Bell Pepper",
+      "condition": "Bacterial Spot (possible)",
+      "status": "diseased",
+      "summary": "Possible bacterial foliage/fruit spot associated with warm, humid, splashing-water conditions.",
+      "nonchemical_care": [
+        "Remove heavily affected fallen debris.",
+        "Avoid working when foliage is wet.",
+        "Use base/drip irrigation and improve airflow."
+      ],
+      "prevention": [
+        "Use certified clean seed/transplants.",
+        "Rotate away from pepper/tomato for 2-3 seasons."
+      ],
+      "when_to_seek_expert": "Confirm locally with an agricultural extension specialist before considering any registered management.",
+      "review_status": "draft_pending_agronomist_review",
+      "disclaimer": "Educational decision-support only; not a confirmed diagnosis or chemical prescription."
+    },
+    "Pepper__bell___healthy": {
+      "crop": "Bell Pepper",
+      "condition": "Healthy Appearance",
+      "status": "healthy",
+      "summary": "No obvious supported disease pattern detected in this leaf image.",
+      "nonchemical_care": [
+        "Continue routine scouting of stems, undersides, and fruit.",
+        "Water consistently at soil level."
+      ],
+      "prevention": [
+        "Maintain balanced nutrition, spacing, and crop rotation."
+      ],
+      "when_to_seek_expert": "Consult extension services if wilting, stunting, or new lesions appear elsewhere.",
+      "review_status": "draft_pending_agronomist_review",
+      "disclaimer": "A healthy leaf prediction does not prove the whole plant is disease-free."
+    },
+    "Potato___Early_blight": {
+      "crop": "Potato",
+      "condition": "Early Blight (possible)",
+      "status": "diseased",
+      "summary": "Possible fungal foliage disease producing concentric brown lesions, often on older lower leaves.",
+      "nonchemical_care": [
+        "Remove severely affected lower leaves.",
+        "Avoid late-day overhead watering.",
+        "Maintain steady moisture and nutrition."
+      ],
+      "prevention": [
+        "Rotate 2-3 years with non-hosts and clear post-harvest residue."
+      ],
+      "when_to_seek_expert": "Confirm with a local extension specialist to distinguish early blight from late blight.",
+      "review_status": "draft_pending_agronomist_review",
+      "disclaimer": "Educational decision-support only; not a confirmed diagnosis or chemical prescription."
+    },
+    "Potato___Late_blight": {
+      "crop": "Potato",
+      "condition": "Late Blight (possible \u2014 high-impact)",
+      "status": "diseased",
+      "summary": "Possible fast-spreading oomycete disease favored by cool, wet weather.",
+      "nonchemical_care": [
+        "Bag and remove suspect infected tissue; do not compost.",
+        "Eliminate overhead watering."
+      ],
+      "prevention": [
+        "Plant certified seed tubers, remove volunteers, and follow local blight alerts."
+      ],
+      "when_to_seek_expert": "URGENT: Contact your local agricultural extension office immediately for verified confirmation.",
+      "review_status": "draft_pending_agronomist_review",
+      "disclaimer": "Educational decision-support only; not a confirmed diagnosis or chemical prescription."
+    },
+    "Potato___healthy": {
+      "crop": "Potato",
+      "condition": "Healthy Appearance",
+      "status": "healthy",
+      "summary": "No obvious supported disease pattern detected in this potato leaf image.",
+      "nonchemical_care": [
+        "Continue canopy scouting, especially during cool humid weather.",
+        "Water at soil level."
+      ],
+      "prevention": [
+        "Use certified seed tubers and rotate away from solanaceous crops."
+      ],
+      "when_to_seek_expert": "Seek prompt extension advice if dark water-soaked lesions or white mildew appear.",
+      "review_status": "draft_pending_agronomist_review",
+      "disclaimer": "A healthy leaf prediction does not prove the whole plant is disease-free."
+    },
+    "Tomato_Bacterial_spot": {
+      "crop": "Tomato",
+      "condition": "Bacterial Spot (possible)",
+      "status": "diseased",
+      "summary": "Possible bacterial leaf/fruit spot spread by rain splash and wet handling.",
+      "nonchemical_care": [
+        "Avoid handling wet plants; sanitize tools.",
+        "Mulch soil and water at the base."
+      ],
+      "prevention": [
+        "Use certified clean seed/transplants and 2-3 year crop rotation."
+      ],
+      "when_to_seek_expert": "Confirm locally to separate bacterial spot from bacterial speck or fungal spots.",
+      "review_status": "draft_pending_agronomist_review",
+      "disclaimer": "Educational decision-support only; not a confirmed diagnosis or chemical prescription."
+    },
+    "Tomato_Early_blight": {
+      "crop": "Tomato",
+      "condition": "Early Blight (possible)",
+      "status": "diseased",
+      "summary": "Possible fungal tomato disease with target-like concentric spots starting on lower leaves.",
+      "nonchemical_care": [
+        "Prune lower affected leaves and discard off-site.",
+        "Stake/trellis and mulch soil."
+      ],
+      "prevention": [
+        "Rotate 2-3 seasons, clear residue, and space plants for airflow."
+      ],
+      "when_to_seek_expert": "Seek local extension confirmation if defoliation or stem/fruit lesions progress.",
+      "review_status": "draft_pending_agronomist_review",
+      "disclaimer": "Educational decision-support only; not a confirmed diagnosis or chemical prescription."
+    },
+    "Tomato_Late_blight": {
+      "crop": "Tomato",
+      "condition": "Late Blight (possible \u2014 high-impact)",
+      "status": "diseased",
+      "summary": "Possible destructive oomycete disease favored by cool, damp weather.",
+      "nonchemical_care": [
+        "Bag and dispose of suspect infected material; do not compost.",
+        "Improve airflow and stop overhead watering."
+      ],
+      "prevention": [
+        "Use clean transplants, resistant varieties where adapted, and remove volunteers."
+      ],
+      "when_to_seek_expert": "URGENT: Contact your local agricultural extension office immediately for verified confirmation.",
+      "review_status": "draft_pending_agronomist_review",
+      "disclaimer": "Educational decision-support only; not a confirmed diagnosis or chemical prescription."
+    },
+    "Tomato_Leaf_Mold": {
+      "crop": "Tomato",
+      "condition": "Leaf Mold (possible)",
+      "status": "diseased",
+      "summary": "Possible fungal foliage disease common in high-humidity canopies or greenhouses.",
+      "nonchemical_care": [
+        "Increase ventilation and pruning to reduce humidity.",
+        "Water at base early in the day."
+      ],
+      "prevention": [
+        "Select leaf-mold-resistant cultivars and sanitize protected structures."
+      ],
+      "when_to_seek_expert": "Consult extension services if underside velvety growth persists despite airflow fixes.",
+      "review_status": "draft_pending_agronomist_review",
+      "disclaimer": "Educational decision-support only; not a confirmed diagnosis or chemical prescription."
+    },
+    "Tomato_Septoria_leaf_spot": {
+      "crop": "Tomato",
+      "condition": "Septoria Leaf Spot (possible)",
+      "status": "diseased",
+      "summary": "Possible fungal disease forming small circular spots with gray/tan centers on lower leaves.",
+      "nonchemical_care": [
+        "Remove lower spotted leaves and mulch soil.",
+        "Keep foliage dry with base watering."
+      ],
+      "prevention": [
+        "Rotate crops, control solanaceous weeds, and clear post-harvest debris."
+      ],
+      "when_to_seek_expert": "Contact local extension if leaf loss spreads upward or exposes fruit.",
+      "review_status": "draft_pending_agronomist_review",
+      "disclaimer": "Educational decision-support only; not a confirmed diagnosis or chemical prescription."
+    },
+    "Tomato_Spider_mites_Two_spotted_spider_mite": {
+      "crop": "Tomato",
+      "condition": "Two-Spotted Spider Mite Damage (possible)",
+      "status": "diseased",
+      "summary": "Possible sap-feeding mite stippling and bronzing, favored by hot, dry, dusty weather.",
+      "nonchemical_care": [
+        "Check undersides with a hand lens.",
+        "Rinse undersides gently with water and maintain hydration."
+      ],
+      "prevention": [
+        "Reduce dust and avoid unnecessary broad-spectrum sprays that harm predatory mites."
+      ],
+      "when_to_seek_expert": "Consult a local extension entomologist if fine webbing persists.",
+      "review_status": "draft_pending_agronomist_review",
+      "disclaimer": "Educational decision-support only; not a confirmed diagnosis or chemical prescription."
+    },
+    "Tomato__Target_Spot": {
+      "crop": "Tomato",
+      "condition": "Target Spot (possible)",
+      "status": "diseased",
+      "summary": "Possible fungal spotting enlarging into concentric lesions in warm, humid conditions.",
+      "nonchemical_care": [
+        "Prune for airflow and eliminate overhead watering.",
+        "Remove heavily spotted lower leaves."
+      ],
+      "prevention": [
+        "Rotate crops, clear debris, and avoid excess nitrogen."
+      ],
+      "when_to_seek_expert": "Seek diagnostic confirmation locally since target spot resembles early blight.",
+      "review_status": "draft_pending_agronomist_review",
+      "disclaimer": "Educational decision-support only; not a confirmed diagnosis or chemical prescription."
+    },
+    "Tomato__Tomato_YellowLeaf__Curl_Virus": {
+      "crop": "Tomato",
+      "condition": "Tomato Yellow Leaf Curl Virus (possible)",
+      "status": "diseased",
+      "summary": "Possible whitefly-transmitted viral disease; plant viruses cannot be cured once infected.",
+      "nonchemical_care": [
+        "Inspect for whiteflies.",
+        "Remove and bag strongly symptomatic plants early and manage weed hosts."
+      ],
+      "prevention": [
+        "Use TYLCV-resistant varieties, clean transplants, and insect netting in nurseries."
+      ],
+      "when_to_seek_expert": "Consult extension services for lab/strip confirmation and regional whitefly IPM.",
+      "review_status": "draft_pending_agronomist_review",
+      "disclaimer": "Educational decision-support only; not a confirmed diagnosis or chemical prescription."
+    },
+    "Tomato__Tomato_mosaic_virus": {
+      "crop": "Tomato",
+      "condition": "Tomato Mosaic Virus (possible)",
+      "status": "diseased",
+      "summary": "Possible mechanically transmitted viral mottling; no curative spray exists.",
+      "nonchemical_care": [
+        "Isolate/remove symptomatic plants carefully.",
+        "Wash hands and sanitize tools; avoid saving suspect seed."
+      ],
+      "prevention": [
+        "Plant certified seed and resistant cultivars; clear infected residue."
+      ],
+      "when_to_seek_expert": "Confirm via a diagnostic clinic since mosaic symptoms resemble nutrient/herbicide stress.",
+      "review_status": "draft_pending_agronomist_review",
+      "disclaimer": "Educational decision-support only; not a confirmed diagnosis or chemical prescription."
+    },
+    "Tomato_healthy": {
+      "crop": "Tomato",
+      "condition": "Healthy Appearance",
+      "status": "healthy",
+      "summary": "No obvious supported disease pattern detected in this tomato leaf image.",
+      "nonchemical_care": [
+        "Continue routine whole-plant scouting.",
+        "Water at the soil base and keep good airflow."
+      ],
+      "prevention": [
+        "Mulch, trellis, rotate crops, and use clean transplants."
+      ],
+      "when_to_seek_expert": "Consult extension services if spots, curling, wilting, or webbing develop.",
+      "review_status": "draft_pending_agronomist_review",
+      "disclaimer": "A healthy leaf prediction does not prove the whole plant is disease-free."
+    }
+  }
+}
