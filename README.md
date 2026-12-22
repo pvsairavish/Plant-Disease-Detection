@@ -20,11 +20,12 @@
 [![Benchmarks](https://img.shields.io/badge/Verified_Benchmarks-172B24?style=for-the-badge)](#-verified-model-benchmarks)
 [![Local Setup](https://img.shields.io/badge/Local_Setup-166534?style=for-the-badge)](#-local-installation--setup)
 [![Dataset](https://img.shields.io/badge/Dataset-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/datasets/emmarex/plantdisease)
+[![Live App](https://img.shields.io/badge/Live_App-14543D?style=for-the-badge&logo=streamlit&logoColor=white)](https://plant-disease-detection-rj5rar8meyf8kc3nhxcg5z.streamlit.app/)
 
 ---
 
-### 🌐 **Interactive Web Application**
-🚧 **Public URL:** *[Pending Streamlit Community Cloud Deployment — runs locally at `http://127.0.0.1:8501`]*  
+### 🌐 **Live Interactive Web Application**
+👉 **[Launch PlantGuard AI on Streamlit Cloud](https://plant-disease-detection-rj5rar8meyf8kc3nhxcg5z.streamlit.app/)** 👈  
 *[Explore Kaggle Notebook](./notebook/plant-disease-detection.ipynb) · [Streamlit App Entrypoint](./streamlit_app/app.py) · [Manifest & SHA-256 Checksums](./streamlit_app/artifacts/model_bundle_v1/manifest.json) · [`requirements.txt`](./streamlit_app/requirements.txt)*
 
 </div>
